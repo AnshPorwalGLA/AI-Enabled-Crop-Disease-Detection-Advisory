@@ -1,0 +1,1 @@
+# AI-Enabled-Crop-Disease-Detection-Advisory
